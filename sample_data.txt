@@ -1,0 +1,8 @@
+Artificial Intelligence (AI) is intelligence demonstrated by machines, as opposed to intelligence of humans and other animals. 
+Example tasks in which this is done include speech recognition, computer vision, translation between (natural) languages, as well as other mappings of inputs.
+
+Machine learning (ML) is a field of inquiry devoted to understanding and building methods that 'learn', that is, methods that leverage data to improve performance on some set of tasks. It is seen as a part of artificial intelligence.
+
+Retrieval-Augmented Generation (RAG) is a technique that grants generative artificial intelligence models information retrieval capabilities. It modifies interactions with a large language model (LLM) so that the model responds to user queries with reference to a specified set of documents. This reduces hallucinations and ensures the model is using the most up-to-date and specific knowledge available.
+
+ChromaDB is an open-source vector database designed specifically to store and retrieve vector embeddings efficiently. It's often used in RAG systems to hold the embeddings of the document chunks.
